@@ -53,6 +53,12 @@
     "headline": "Beispielprojekte",
     "items": [
       {
+        "id": "ochebeam",
+        "title": "Ochebeam",
+        "description": "Eine selbst-gehostete Webanwendung für die Durchführung von Dartsturnieren im Heimnetzwerk. Enthält eine Scoring-Engine, Turnierstände und Live-TV-Anzeigen durch Übertragung von IP-Kamerastreams.",
+        "imageAlt": "Ochebeam Screenshot"
+      },
+      {
         "id": "f1scorer",
         "title": "F1 2014 Season Manager",
         "description": "Anwendung um eine Saison im F1 2014 Splitscreen Modus zu tracken. Bietet Optionen zur Erstellung eigener Rennkalender und Punktesysteme.",

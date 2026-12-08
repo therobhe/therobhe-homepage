@@ -6,6 +6,7 @@ import musterstadt from "../assets/projects/musterstadt.webp";
 import lyricsPoster from "../assets/projects/lyricsPoster.webp";
 import muiDashboard from "../assets/projects/muiDashboard.webp";
 import f1scorer from "../assets/projects/f1scorer.webp";
+import ochebeam from "../assets/projects/ochebeam.webp";
 /*import project4 from "../assets/projects/project-4.webp";*/
 
 interface ExperienceTechnology {
@@ -43,6 +44,12 @@ export const EXPERIENCES: ExperienceTechnology[] = [
 /* Projects */
 export const PROJECTS: Project[] = [
   {
+    id: "ochebeam",
+    image: ochebeam,
+    technologies: ["HTML", "CSS", "JavaScript", "WebSockets"],
+    links: ["https://github.com/therobhe/ochebeam", "https://ochebeam.netlify.app/"]
+  },
+  {
     id: "f1scorer",
     image: f1scorer,
     technologies: ["React", "React Router", "TypeScript", "TailwindCSS"],
@@ -75,15 +82,15 @@ export const PROJECTS: Project[] = [
   {
     id: "portfolio",
     image: project3,
-    technologies: ["React","TypeScript", "TailwindCSS", "FramerMotion"],
+    technologies: ["React", "TypeScript", "TailwindCSS", "FramerMotion"],
     links: ["https://github.com/therobhe/react-homepage/"]
   },
-/*  {
-    id: "task-manager",
-    image: project2,
-    technologies: ["React", "TailwindCSS"],
-    links: ["https://github.com/therobhe/project-managing-tool/"]
-  }*/
+  /*  {
+      id: "task-manager",
+      image: project2,
+      technologies: ["React", "TailwindCSS"],
+      links: ["https://github.com/therobhe/project-managing-tool/"]
+    }*/
   /*  {
       title: "Quiz App",
       image: project4,
